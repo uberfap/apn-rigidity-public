@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APN Rigidity — Skander Jeddi</title>
+<meta name="description" content="Research on almost perfect nonlinear functions, Sidon sets, and exclude multiplicities by Skander Jeddi.">
+<meta name="citation_title" content="Kaleyski's axis multiplicity conjecture for the Dobbertin APN family">
+<meta name="citation_author" content="Jeddi, Skander">
+<meta name="citation_publication_date" content="2026/12/05">
+<meta name="citation_pdf_url" content="https://uberfap.github.io/apn-rigidity-public/papers/dobbertin-axis.pdf">
+<link rel="canonical" href="https://uberfap.github.io/apn-rigidity-public/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">MATHEMATICS / CRYPTOGRAPHY</p>
+<h1>APN Rigidity</h1>
+<p class="lead">Research on almost perfect nonlinear functions, Sidon sets and exclude multiplicities.</p>
+<p class="author">Skander Jeddi</p>
+</header>
+<section aria-labelledby="papers">
+<h2 id="papers">Research papers</h2>
+<article>
+<p class="eyebrow">PREPRINT · 2026</p>
+<h3>Kaleyski’s axis multiplicity conjecture for the Dobbertin APN family</h3>
+<p class="muted">Skander Jeddi · 5 December 2026</p>
+<h4>Abstract</h4>
+<p>For an almost perfect nonlinear (APN) power function over a binary finite field, Kaleyski conjectured that the exclude multiplicities of its graph at the two unit-axis points agree with those of the Gold function. This paper establishes the even-dimensional Dobbertin case. The horizontal-axis value follows from the output multiset; the other axis is evaluated using signed Walsh formulas, a Mellin transform, weighted fourth and sixth moments, and quadratic Gauss completion. The argument is uniform in the dimension.</p>
+<div class="theorem"><strong>Main theorem.</strong> For <i>j</i> ≥ 1, set <i>s</i> = 4<sup>j</sup> and <i>F</i><sub>s</sub>(<i>x</i>) = <i>x</i><sup>s⁴+s³+s²+s−1</sup> on 𝔽<sub>s⁵</sub>. Then
+<div class="formula" aria-label="Both unit-axis multiplicities equal s to the fifth minus two plus two times negative one to the j plus one times s to the five halves, divided by six.">m<sub>F</sub>(0,1) = m<sub>F</sub>(1,0) = <span class="frac"><span>s⁵ − 2 + 2(−1)<sup>j+1</sup>s<sup>5/2</sup></span><span>6</span></span>.</div></div>
+<p class="actions"><a id="pdf-link" class="primary" href="papers/dobbertin-axis.pdf">Read the paper (PDF)</a> <a class="secondary" href="papers/dobbertin-axis.bib" download>BibTeX</a></p>
+<p id="pdf-status" class="muted small" role="status" hidden></p>
+<details><summary>Citation</summary><pre>@unpublished{jeddi2026dobbertin,
+  author = {Jeddi, Skander},
+  title = {Kaleyski's axis multiplicity conjecture for the {Dobbertin} {APN} family},
+  year = {2026},
+  month = dec,
+  note = {Preprint, 5 December 2026},
+  url = {https://uberfap.github.io/apn-rigidity-public/papers/dobbertin-axis.pdf}
+}
+</pre></details>
+<p class="muted small">Preprint, not peer-reviewed. The new argument was formalized in Lean 4 under explicit external APN, signed Walsh and finite-field character-data hypotheses. The manuscript discloses substantial AI assistance; the formalization source is not publicly available.</p>
+</article></section>
+<section><h2>Scope</h2><p>The theorem concerns the Dobbertin family; it does not resolve the unrestricted APN rigidity conjecture or the axis multiplicity conjecture for arbitrary even-dimensional APN monomials.</p></section>
+<section><h2>Version history</h2><p><strong>5 December 2026</strong> — Manuscript dated 5 December 2026. Initial public-site version.</p></section>
+<footer>Skander Jeddi · APN Rigidity Research · <a href="https://github.com/uberfap/apn-rigidity-public">Publication repository</a></footer>
+</main>
+<script>
+fetch("papers/dobbertin-axis.pdf",{method:"HEAD",cache:"no-cache"}).then(response=>{
+ if(response.status===404){document.getElementById("pdf-link").hidden=true;const status=document.getElementById("pdf-status");status.textContent="The PDF is not yet available on this site.";status.hidden=false;}
+}).catch(()=>{});
+</script>
+</body></html>

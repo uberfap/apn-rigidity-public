@@ -1,0 +1,21 @@
+:root{color-scheme:light dark;--bg:#faf9f6;--ink:#202321;--muted:#626862;--line:#d7dad4;--panel:#f0f1ed;--accent:#253e31}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:850px;margin:auto;padding:75px 28px 40px}header{padding-bottom:32px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:11px;letter-spacing:.15em;font-weight:650;color:var(--muted)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(44px,8vw,72px);letter-spacing:-.04em;margin:12px 0}
+h2{font-size:29px;margin:0 0 24px}h3{font-size:clamp(23px,4vw,31px);margin:8px 0 12px}h4{font-size:16px;margin-bottom:0}
+.lead{font-size:20px;max-width:650px}.author{font-weight:550}
+section{padding:38px 0;border-bottom:1px solid var(--line)}
+article{border:1px solid var(--line);border-radius:8px;padding:clamp(18px,4vw,32px)}
+.muted,footer{color:var(--muted)}.small,footer{font-size:13px}
+.theorem{background:var(--panel);padding:16px 18px;border-left:3px solid var(--accent);border-radius:2px}
+.formula{font-family:Georgia,serif;text-align:center;overflow-x:auto;white-space:nowrap;margin:14px 0}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.5}.frac span:first-child{border-bottom:1px solid currentColor}
+.primary,.secondary{display:inline-block;text-decoration:none;padding:9px 15px;border:1px solid var(--accent);border-radius:4px;font-size:14px;font-weight:600;margin:5px 8px 5px 0}
+.primary{background:var(--accent);color:var(--bg)}.secondary,a{color:var(--accent)}a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+details{font-size:14px}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);padding:12px}footer{padding-top:25px}
+@media(prefers-color-scheme:dark){:root{--bg:#171b19;--ink:#eceee9;--muted:#a9b0a9;--line:#3a423c;--panel:#222b25;--accent:#b9d1c0}}
+@media(max-width:500px){main{padding:40px 18px}body{font-size:15px}}
